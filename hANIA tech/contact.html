@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+        
+    </head>
+         <style>
+          body{
+            font-family: "Inter Tight", sans-serif;
+    background-color: var(--ivory);
+          }
+            .contact .info-box {
+  background-color: #4f0849;
+  color: white;
+  padding: 3rem;
+  border-radius: 1rem;
+  height: 100%;
+}
+
+.contact .info-box h3 {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 767.98px) {
+  .contact .info-box h3 {
+    font-size: 1.75rem;
+  }
+}
+
+.contact .info-box p {
+  opacity: 0.8;
+  margin-bottom: 2rem;
+}
+
+.contact .info-box a {
+  color: white;
+}
+
+@media (max-width: 992px) {
+  .contact .info-box {
+    padding: 1.5rem;
+  }
+}
+
+.contact .info-item {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.contact .info-item:last-child {
+  margin-bottom: 0;
+}
+
+.contact .info-item .icon-box {
+  width: 3.5rem;
+  height: 3.5rem;
+  background-color: color-mix(in srgb,white, transparent 85%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: 0.3s;
+}
+
+.contact .info-item .icon-box i {
+  font-size: 1.5rem;
+  color: white;
+}
+
+.contact .info-item:hover .icon-box {
+  background-color: color-mix(in srgb, white, transparent 70%);
+}
+
+.contact .info-item .content h4 {
+  color: white;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.contact .info-item .content p {
+  margin-bottom: 0.25rem;
+  font-size: 0.95rem;
+}
+
+.contact .info-item .content p:last-child {
+  margin-bottom: 0;
+}
+
+.contact .contact-form {
+  background-color: white;
+  padding: 3rem;
+  border-radius: 1rem;
+  height: 100%;
+  box-shadow: 0 0 335px rgba(11, 11, 11, 0.05);
+}
+
+@media (max-width: 992px) {
+  .contact .contact-form {
+    padding: 1.5rem;
+  }
+}
+
+.contact .contact-form h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .contact .contact-form h3 {
+    font-size: 1.75rem;
+  }
+}
+
+.contact .contact-form p {
+  color: color-mix(in srgb, black, transparent 25%);
+  margin-bottom: 2rem;
+}
+
+.contact .contact-form .form-control,
+.contact .contact-form .form-select {
+  padding: 0.875rem 1.25rem;
+  border-color: color-mix(in srgb, black, transparent 90%);
+  border-radius: 0.5rem;
+  background-color: color-mix(in srgb,white 90%, white 5%);
+  color: var(--default-color);
+}
+
+.contact .contact-form .form-control:focus,
+.contact .contact-form .form-select:focus {
+  box-shadow: none;
+  border-color: rgb(95, 92, 92);
+}
+
+.contact .contact-form .form-control::placeholder,
+.contact .contact-form .form-select::placeholder {
+  color: color-mix(in srgb, var(--default-color), transparent 50%);
+}
+
+.contact .contact-form .btn {
+  background-color:#d4af37;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: 0.3s;
+  margin-top: 30px;
+}
+
+.contact .contact-form .btn i {
+  font-size: 1.25rem;
+}
+
+.contact .contact-form .btn:hover {
+  background-color: color-mix(in srgb, #bc80b7, #4f0849 20%);
+}
+
+/*--------------------------------------------------------------
+# Service Details Section
+--------------------------------------------------------------*/
+.footer-social{
+   
+   display: flex;
+   justify-content: space-between;
+
+}
+.footer-logo h2 {
+   font-size:44px;
+   color: #2f2a39;
+}
+
+.footer-logo p {
+   color: #2f2a39;
+   font-size: 14px;
+}
+
+
+
+.footer-menu h4, .footer-contact h4 {
+   color: #2f2a39;
+   font-size: 16px;
+}
+
+.footer-menu ul {
+   list-style: none;
+   padding: 0;
+}
+
+.footer-menu li {
+   margin: 9px 0;
+}
+
+.footer-menu a {
+   text-decoration: none;
+   color: #2f2a39;
+}
+
+.footer-contact p {
+   margin: 9px 0;
+   color: #2f2a39;
+}
+
+.footer-bottom {
+   margin-top: 50px;
+   font-size: 14px;
+   color: var(--blue-violet);
+   
+}
+
+.footer-bottom a {
+   color: var(--blue-violet);
+   text-decoration: none;
+}
+.rob{
+width:90px;
+height: 90px;
+}
+.robey{
+   margin-left: -20px;
+   margin-top: 20px;
+}
+
+.robhj{
+   letter-spacing: 9px;
+   font-size: 10px;
+}
+.dum{
+   border: none;
+   width: 200px;
+   padding: 8px 8px;
+   border-radius: 10px;
+}
+.dunjk{
+   width: 100px;
+   padding: 8px 8px;
+   margin-left: 5px;
+   border: none;
+   background-color: #d4af37;
+   border-radius: 10px;
+   color: #fffff0;
+}
+.dunjk:hover{
+   background-color: transparent;
+   border: 1px solid black;
+   color: black;
+}
+.gumk{
+   margin-right: 10px;
+   justify-content: space-between;
+}
+/*navbar css*/
+nav{
+   background-color:#4f0849;
+   height: 85px;
+   width: 100%;
+   margin-top: 3%; 
+   margin-bottom: -30px;
+   border-radius: 40px;
+   position: relative;
+   z-index: 2;
+  
+}
+.navimg img{
+height: 100px;
+width: 80px;
+}
+
+.cut{
+margin-left: 15rem;
+}
+.nav-link{
+color: #efefef;
+}
+.nav-link:hover{
+color: #d4af37;
+}
+.spinbtn{
+    height:50px;
+    width:135px;
+    border-radius: 40px;
+    background-color:#d4af37;
+    color: #4f0849;
+    box-shadow: none;
+    border: none;
+    margin-right: 2rem;
+}
+.spinbtn:hover{
+    background: none;
+    border: 1px solid #d4af37;
+    color: #fffff0;
+    
+}
+.spinbtn a{
+    text-decoration: none;
+    color: #fffff0;
+}
+
+/* NAVBAR CSS END */
+
+/* HOME CSS START */
+
+.mind1 .carousel-inner{
+border-radius: 40px;
+
+}
+.mind1 .carousel-caption {
+position: absolute;
+text-align: center;
+transform: translate(-50%, -50%);
+
+
+}
+.minf{
+color: var(--purple);
+}
+.mind1 .carousel-caption h1 {
+font-size: 3rem;
+font-weight: bold;
+width: 100%;
+}
+
+.mind1 .carousel-caption p {
+font-size: 1.2rem;
+}
+
+.mind1 .carousel-item img {
+height: 100vh; /* Full screen height */
+object-fit: cover;
+}
+.mind1 .carousel-caption {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+text-align: center;
+width: 80%; /* Adjust width as needed */
+color: white; /* Ensure text is visible */
+}
+
+
+
+
+/*--------------------------------------------------------------
+# Starter Section Section
+--------------------------------------------------------------*/
+
+         </style>
+    <body>
+        <header>
+          <nav class="navbar navbar-expand-md  mx-auto">
+            <div class="container">
+              <a class="navbar-brand" href="index.html"><img src="./img/Hania Technologies white 2.png" alt="" height="300px" width="300px"></a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav cut me-auto mb-2  mb-lg-0">
+                  <li class="nav-item">
+                    <a class="nav-link mx-3" href="#about">About</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link mx-3" href="services.html">Services</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link mx-1" href="#choose">Choose Us</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link mx-3" href="store.html">Store</a>
+                  </li>
+                </ul>
+                <button class=" spinbtn btn-outline-success" type="submit"><a href="contact.html">Contact Us</a></button>
+
+    
+              </div>
+            </div>
+          </nav>
+        </header>
+        <br><br><br>
+        <main>
+            <section id="contact" class="contact section light-background">
+
+                <!-- Section Title -->
+                <div class="container section-title" data-aos="fade-up">
+                  <h2>Contact</h2>
+                  <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+                </div><!-- End Section Title -->
+          
+                <div class="container" data-aos="fade-up" data-aos-delay="100">
+          
+                  <div class="row g-4 g-lg-5">
+                    <div class="col-lg-5">
+                      <div class="info-box" data-aos="fade-up" data-aos-delay="200">
+                        <h3>Contact Info</h3>
+                        <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
+          
+                        <div class="info-item" data-aos="fade-up" data-aos-delay="300">
+                          <div class="icon-box">
+                            <i class="bi bi-geo-alt"></i>
+                          </div>
+                          <div class="content">
+                            <h4>Our Location</h4>
+                            <p>A108 Adam Street</p>
+                            <p>New York, NY 535022</p>
+                          </div>
+                        </div>
+          
+                        <div class="info-item" data-aos="fade-up" data-aos-delay="400">
+                          <div class="icon-box">
+                            <i class="bi bi-telephone"></i>
+                          </div>
+                          <div class="content">
+                            <h4>Phone Number</h4>
+                            <p>+1 5589 55488 55</p>
+                            <p>+1 6678 254445 41</p>
+                          </div>
+                        </div>
+          
+                        <div class="info-item" data-aos="fade-up" data-aos-delay="500">
+                          <div class="icon-box">
+                            <i class="bi bi-envelope"></i>
+                          </div>
+                          <div class="content">
+                            <h4>Email Address</h4>
+                            <p>info@example.com</p>
+                            <p>contact@example.com</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+          
+                    <div class="col-lg-7">
+                      <div class="contact-form" data-aos="fade-up" data-aos-delay="300">
+                        <h3>Get In Touch</h3>
+                        <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
+          
+                        <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+                          <div class="row gy-4">
+          
+                            <div class="col-md-6">
+                              <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                            </div>
+          
+                            <div class="col-md-6 ">
+                              <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                            </div>
+          
+                            <div class="col-12">
+                              <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                            </div>
+          
+                            <div class="col-12">
+                              <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                            </div>
+          
+                            <div class="col-12 text-center">
+                              <div class="loading">Loading</div>
+                              <div class="error-message"></div>
+                              <div class="sent-message">Your message has been sent. Thank you!</div>
+          
+                              <button type="submit" class="btn">Send Message</button>
+                            </div>
+          
+                          </div>
+                        </form>
+          
+                      </div>
+                    </div>
+          
+                  </div>
+          
+                </div>
+          
+              </section>
+        </main>
+        <footer>
+          <div class="container">
+            <br><br><br>
+            <div class="footer-social d-flex">
+            <div class="footer-logo">
+                <div class="d-flex">
+                    <img class="rob" src="./img/Untitled design (1).png" alt="">
+                    <h1 class="robey">ania Technology</h1>
+                </div>
+                <p class="robhj" >FURNISHING <span>MADE SIMPLE</span></p>
+                <p>Stay Inspired with Hania</p>
+                <form id="subscribe-form">
+                    <input class="dum" type="email" placeholder="Enter your email" required>
+                    <button class="dunjk" type="submit">Subscribe</button>
+                </form>
+            </div>
+            
+            <div class="helli d-flex gap-5">
+                <div class="footer-menu">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#">Who we are</a></li>
+                        <li><a href="#">Our services</a></li>
+                        <li><a href="#">Why choose us</a></li>
+                        <li><a href="#">Contact us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Information</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Grammou 71, 15124, Athens, Greece</p>
+                    <p><i class="fas fa-phone"></i> +30 210 699 6846</p>
+                    <p><i class="fas fa-envelope"></i> contact@compatto.gr</p>
+                    <p><i class="fab fa-linkedin"></i> <a href="#">LinkedIn</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+   <hr>
+        <div class="footer-bottom m-5 d-flex gap-5 ">
+          <hr>
+            <p >© 2024 Hania. All rights reserved.</p>
+            
+        </div>
+        </footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+        <script>
+          document.addEventListener("DOMContentLoaded", function () {
+    // Function to handle navigation clicks
+    function handleNavigation(event, sectionId) {
+        event.preventDefault(); // Prevent default link behavior
+        if (window.location.pathname.includes("index.html") || window.location.pathname === "/") {
+            // If already on the home page, scroll to the section
+            scrollToSection(sectionId);
+        } else {
+            // Redirect to home with the section as a hash
+            window.location.href = `index.html#${sectionId}`;
+        }
+    }
+
+    // Function to smoothly scroll to the section
+    function scrollToSection(sectionId) {
+        const section = document.getElementById(sectionId);
+        if (section) {
+            setTimeout(() => {
+                section.scrollIntoView({ behavior: "smooth" });
+            }, 500); // Adding a small delay for better UX
+        }
+    }
+
+    // Add event listeners to navigation links
+    document.querySelector('a[href="#about"]').addEventListener("click", (e) => handleNavigation(e, "about"));
+    document.querySelector('a[href="#choose"]').addEventListener("click", (e) => handleNavigation(e, "choose"));
+
+    // Check if the home page has a section hash in the URL
+    const sectionIdFromURL = window.location.hash.replace("#", "");
+    if (sectionIdFromURL) {
+        scrollToSection(sectionIdFromURL);
+    }
+});
+
+
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    const form = document.querySelector(".php-email-form");
+    const loading = document.querySelector(".loading");
+    const errorMessage = document.querySelector(".error-message");
+    const successMessage = document.querySelector(".sent-message");
+
+    form.addEventListener("submit", function (event) {
+        event.preventDefault(); // Prevent default form submission
+
+        // Basic validation
+        let name = form.name.value.trim();
+        let email = form.email.value.trim();
+        let subject = form.subject.value.trim();
+        let message = form.message.value.trim();
+
+        if (!name || !email || !subject || !message) {
+            errorMessage.textContent = "All fields are required!";
+            errorMessage.style.display = "block";
+            return;
+        }
+
+        // Simulating form submission
+        loading.style.display = "block";
+        errorMessage.style.display = "none";
+        successMessage.style.display = "none";
+
+        setTimeout(() => {
+            loading.style.display = "none";
+            successMessage.style.display = "block";
+            form.reset(); // Reset form fields
+        }, 2000); // Simulate a delay
+    });
+});
+
+        </script>
+    </body>
+</html>
